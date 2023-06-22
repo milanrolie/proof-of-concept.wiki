@@ -1,0 +1,172 @@
+# Analyseren :chart_with_upwards_trend:
+
+## Opdracht
+De opdracht bestaat uit het maken van een loveable one-page website voor Ink. De pagina moet bestaan uit verschillende geanimeerde onderdelen waarin het verhaal van Ink duidelijk weergegeven wordt. Ook moet er een sponsor pagina worden ontworpen en gecodeerd.
+
+## User story
+_De gebruiker wilt informatie kunnen vinden over Ink. En sponsor worden van de organisatie._
+
+## Definition of done
+<img width="1031" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/90cfc62c-3171-4379-b9d6-caa687ac9c42">
+
+## Aanpak
+Allereerst ben ik op gesprek geweest bij de opdrachtgever. Hier heb ik de opdracht besproken met Jort en Willem. De opdracht bestond uit een one-pager voor een loveable brand dat Willen op de markt heeft gezet. Bij de opdrachtgever heb ik vragen gesteld over wat de bedoeling was van de opdracht, wie de doelgroep was en hoe zij de opdracht gerealiseerd wilde hebben. Door de juiste vragen te stellen is het mij duidelijk geworden wat er moest gebeuren dit project. 
+
+Na het gesprek ben ik met mijn groepje gelijk gaan analyseren hoe wij dit project gingen aanpakken. Ik heb een debriefing geschreven en deze naar de opdrachtgever gestuurd. 
+
+[foto debriefing]
+
+Aan de hand van de debriefing en het gesprek met de opdrachtgever ben ik aan de slag gegaan met het uitzoeken hoe ik de website ging bouwen, wat voor animaties er in kwamen en wie welk onderdeel doet. Dit hebben wij genoteerd in het aangeleverde Figma bestand wat wij gekregen hebben van de opdrachtgever. 
+
+<img width="430" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/ccff6cfb-a949-49c5-86e8-caff1b043012">
+Een screenshot van het Figma bestand dat wij hebben gemaakt om de taken te verdelen. 
+
+Aan de hand van het verdeelde werk heb ik een project board gemaakt om de taken verder onder te verdelen binnen het groepje. 
+
+<img width="1434" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/95089f18-006d-4de1-8ecf-5c0327deaa23">
+Hier een screenshot van het gemaakte project board.
+
+# Ontwerpen :nail_care:
+
+## Het idee
+De opdrachtgever heeft tijdens het gesprek uitgelegd dat het ontwerp wat zij hebben gemaakt vast stond en wij dit na konden maken maar dan met code. Aan ons was om animaties toe te passen en verschillende hover states aan de pagina mee te geven. Er moest ook een sponsor pagina komen waar de gebruiker zich kan aanmelden om het project te sponseren. Hier ben ik over na gaan denken en ik had al snel een idee in mijn hoofd wat betreft de animaties. In mijn onderdeel wordt er gebruik gemaakt van data die ingeladen wordt in de pagina. Dit wilde ik animeren op een manier waarop je kon zien hoeveel data er in zat. 
+
+[foto volledige figma] 
+Hier zie je het aangeleverde Figma bestand dat de opdrachtgever heeft gestuurd. 
+
+## Schetsen
+Om mijn animaties goed in kaart te brengen heb ik hier schetsen voor gemaakt. Ik heb deze animatie hetzelfde benaderd als een pagina waarbij de data nog ingeladen moet worden of niet bestaat. Hierdoor heb ik schetsen gemaakt voor de volgende onderdelen. 
+
+### Empty state
+[screenshot empty state schets]
+
+### Loading state
+[screenshot loading state schets]
+
+### Ideal state
+[screenshot loading state schets]
+
+
+# Bouwen :construction_worker:
+
+### Allereest, het skelet
+Om goed samen te kunnen werken en een duidelijke structuur te hebben dit project ben ik dit project begonnen met het maken van een skelet van de website. Hierbij heb ik alle sections benoemd, headings gestijlt, margins en paddings benoemd en de CSS variabelen er in gezet. 
+
+``` CSS
+
+/* Spacing */
+    --innerSpacing: .5rem;
+    --outerSpacing: 1rem;
+
+h1 {
+    font-family: var(--header-font);
+    font-size: 5em;
+    color: var(--justWhite);
+    text-transform: uppercase;
+}
+
+h2 {
+    font-family: var(--paragraph-font);
+    font-size: 3.5em;
+    color: var(--justWhite);
+}
+
+h3 {
+    font-family: var(--paragraph-font);
+    font-size: 2em;
+    color: var(--justWhite);
+}
+```
+
+
+```html
+<body>
+    <header>
+        <nav></nav>
+    </header>
+    <section class="hero"></section>
+    <section class="intro"></section>
+    <section class="legends"></section>
+    <section class="numbers"></section>
+    <section class="sponsors"></section>
+    <section class="story"></section>
+    <section class="news"></section>
+    <footer>
+        <nav></nav>
+    </footer>
+</body>
+```
+Hier is te zien hoe de basis is neergezet, iedereen kon hierbij mooi in zijn eigen section werken. Deze structuur staat ook gelijk met hoe wij het in Figma hadden opgebouwd. 
+
+## Code
+
+### Numbers section
+Mijn onderdeel was vrij complex, ik moest gebruik maken vaan veel SVG bestanden die allemaal op de juiste plek moesten staan. Ik heb hiervoor gebruik gemaakt van CSS grid. Met het grid heb ik de verschillende SVG's op de juiste plek gezet. Door veel gebruik te maken van `position: relative;` en `position: absolute;` heb ik het voor elkaar gekregen om alle componenten op de juiste plekken te krijgen. Om dit onderdeel responsive te maken heb ik lang na moeten denken. Ik heb geschetst om te kijken hoe het was om het onderdeel te draaien met 90 graden om het in de lengte weer te geven.
+
+[schets 90 graden]
+Hier heb ik geschetst hoe het er uit komt te zien als de content gedraaid is. 
+
+[uitwerking 90 graden]
+Hier is te zien hoe aan de hand van de schets ik de content heb kunnen draaien en verwerken in de website. 
+
+Om de svg's responsive te krijgen heb ik een hulplijn insgeschakeld. Cyd heeft mij uitgelegd hoe ik met een variabele en verhoudingen de SVG's responsive op kan zetten zodat deze meeschalen met een berekening op de view width.
+
+```CSS
+.numbers-wrapper svg {
+    width: calc(var(--ratio) * 100vw);
+    height: auto;
+    overflow: visible;
+}
+```
+Hier staat de CSS van de SVG waardoor de breedte meegaat. 
+
+## Greensock  :green_heart:
+
+
+``` javascript
+gsap.to(".nr358", {
+  scrollTrigger: {
+    trigger: ".filled",
+    start: "center center",
+    // markers: true,
+  },
+  innerText: 358,
+  duration: 3,
+  ease: Power4.easeOut,
+  snap: {
+    innerText: 1,
+  },
+});
+```
+De innertext optie binnen GSAP zorgt ervoor dat de getallen oplopen van 0 naar het juiste getal.
+
+``` javascript
+gsap.from(".filled", {
+  scrollTrigger: {
+    trigger: ".filled",
+    start: "center center",
+    // markers: true,
+  },
+  stagger: 0.4,
+  duration: 3,
+  ease: Power4.easeOut,
+  "--variable": 1,
+});
+```
+In deze code pas ik door middel van een animatie een clip path aan binnen een path van de SVG, hierdoor wordt door een berekening de svg gevuld. Ook is dit heel makkelijk te vertalen in de verticale versie van dit onderdeel.
+
+# Integreren :twisted_rightwards_arrows:
+vertellen over de integratie met prismic!
+
+# Testen :sparkles:
+vertellen over code van groepje
+
+
+# Oplevering bij de opdrachtgever :office:
+
+## Presenteren
+
+Coming soon..
+
+# Samenwerking :dancers:
+
