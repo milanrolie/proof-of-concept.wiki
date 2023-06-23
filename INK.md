@@ -23,7 +23,8 @@ Een screenshot van het Figma bestand dat wij hebben gemaakt om de taken te verde
 
 Aan de hand van het verdeelde werk heb ik een project board gemaakt om de taken verder onder te verdelen binnen het groepje. 
 
-<img width="1434" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/95089f18-006d-4de1-8ecf-5c0327deaa23">
+<img width="1434" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/95089f18-006d-4de1-8ecf-5c0327deaa23"> <br>
+
 Hier een screenshot van het gemaakte project board.
 
 # Ontwerpen :nail_care:
