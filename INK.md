@@ -160,7 +160,9 @@ In deze code pas ik door middel van een animatie een clip path aan binnen een pa
 vertellen over de integratie met prismic!
 
 # Testen :sparkles:
-vertellen over code van groepje
+Omdat wij met z'n vieren samen werkten heb ik bij iedere keer dat er code werd gepusht de website getest. Er zijn veel conflicten geweest die onderdelen op de website stuk lieten gaan. Door iedere keer de hele website grondig te testen als er code werd toegevoegd heb ik veel stukken code kunnen fixen. 
+
+Ook heb ik de code door de HTML validator gedaan. Hieruit kwamen redelijk wat problemen. 
 
 
 # Oplevering bij de opdrachtgever :office:
@@ -170,4 +172,6 @@ vertellen over code van groepje
 Coming soon..
 
 # Samenwerking :dancers:
+
+
 
