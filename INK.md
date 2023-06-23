@@ -42,14 +42,13 @@ _Hier zie je het aangeleverde Figma bestand dat de opdrachtgever heeft gestuurd.
 Om mijn animaties goed in kaart te brengen heb ik hier schetsen voor gemaakt. Ik heb deze animatie hetzelfde benaderd als een pagina waarbij de data nog ingeladen moet worden of niet bestaat. Hierdoor heb ik schetsen gemaakt voor de volgende onderdelen. 
 
 ### Empty state
-[screenshot empty state schets]
+<img width="906" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/7f64e4df-1a4d-473f-8183-7ad22599ce68">
 
 ### Loading state
-[screenshot loading state schets]
+<img width="850" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/e1f27239-dd46-4405-afea-66325bfd80f5">
 
 ### Ideal state
-[screenshot loading state schets]
-
+<img width="796" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/4cb28f19-b6df-41b2-b5e6-ac3cf361507e">
 
 # Bouwen :construction_worker:
 
