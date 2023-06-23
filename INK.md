@@ -14,7 +14,8 @@ Allereerst ben ik op gesprek geweest bij de opdrachtgever. Hier heb ik de opdrac
 
 Na het gesprek ben ik met mijn groepje gelijk gaan analyseren hoe wij dit project gingen aanpakken. Ik heb een debriefing geschreven en deze naar de opdrachtgever gestuurd. 
 
-[foto debriefing]
+<img width="502" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/3829f7c1-a53b-4ecc-a514-1443b739257d"> <br>
+_ Debriefing _
 
 Aan de hand van de debriefing en het gesprek met de opdrachtgever ben ik aan de slag gegaan met het uitzoeken hoe ik de website ging bouwen, wat voor animaties er in kwamen en wie welk onderdeel doet. Dit hebben wij genoteerd in het aangeleverde Figma bestand wat wij gekregen hebben van de opdrachtgever. 
 
@@ -24,14 +25,17 @@ Een screenshot van het Figma bestand dat wij hebben gemaakt om de taken te verde
 Aan de hand van het verdeelde werk heb ik een project board gemaakt om de taken verder onder te verdelen binnen het groepje. 
 
 <img width="1434" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/95089f18-006d-4de1-8ecf-5c0327deaa23"> <br>
-_Hier een screenshot van het gemaakte project board._
+_ Hier een screenshot van het gemaakte project board. _
 
 # Ontwerpen :nail_care:
 
 ## Het idee
 De opdrachtgever heeft tijdens het gesprek uitgelegd dat het ontwerp wat zij hebben gemaakt vast stond en wij dit na konden maken maar dan met code. Aan ons was om animaties toe te passen en verschillende hover states aan de pagina mee te geven. Er moest ook een sponsor pagina komen waar de gebruiker zich kan aanmelden om het project te sponseren. Hier ben ik over na gaan denken en ik had al snel een idee in mijn hoofd wat betreft de animaties. In mijn onderdeel wordt er gebruik gemaakt van data die ingeladen wordt in de pagina. Dit wilde ik animeren op een manier waarop je kon zien hoeveel data er in zat. 
 
-[foto volledige figma] 
+<img width="421" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/82778e86-4746-4c25-8574-19c6ad24f52f">
+<img width="398" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/b1a01731-bb61-41db-91a2-69cc8e5b6f9f">
+
+
 _Hier zie je het aangeleverde Figma bestand dat de opdrachtgever heeft gestuurd. _
 
 ## Schetsen
