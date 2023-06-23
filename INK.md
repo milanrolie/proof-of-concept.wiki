@@ -24,8 +24,7 @@ Een screenshot van het Figma bestand dat wij hebben gemaakt om de taken te verde
 Aan de hand van het verdeelde werk heb ik een project board gemaakt om de taken verder onder te verdelen binnen het groepje. 
 
 <img width="1434" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/95089f18-006d-4de1-8ecf-5c0327deaa23"> <br>
-
-Hier een screenshot van het gemaakte project board.
+_Hier een screenshot van het gemaakte project board._
 
 # Ontwerpen :nail_care:
 
@@ -33,7 +32,7 @@ Hier een screenshot van het gemaakte project board.
 De opdrachtgever heeft tijdens het gesprek uitgelegd dat het ontwerp wat zij hebben gemaakt vast stond en wij dit na konden maken maar dan met code. Aan ons was om animaties toe te passen en verschillende hover states aan de pagina mee te geven. Er moest ook een sponsor pagina komen waar de gebruiker zich kan aanmelden om het project te sponseren. Hier ben ik over na gaan denken en ik had al snel een idee in mijn hoofd wat betreft de animaties. In mijn onderdeel wordt er gebruik gemaakt van data die ingeladen wordt in de pagina. Dit wilde ik animeren op een manier waarop je kon zien hoeveel data er in zat. 
 
 [foto volledige figma] 
-Hier zie je het aangeleverde Figma bestand dat de opdrachtgever heeft gestuurd. 
+_Hier zie je het aangeleverde Figma bestand dat de opdrachtgever heeft gestuurd. _
 
 ## Schetsen
 Om mijn animaties goed in kaart te brengen heb ik hier schetsen voor gemaakt. Ik heb deze animatie hetzelfde benaderd als een pagina waarbij de data nog ingeladen moet worden of niet bestaat. Hierdoor heb ik schetsen gemaakt voor de volgende onderdelen. 
@@ -97,7 +96,7 @@ h3 {
     </footer>
 </body>
 ```
-Hier is te zien hoe de basis is neergezet, iedereen kon hierbij mooi in zijn eigen section werken. Deze structuur staat ook gelijk met hoe wij het in Figma hadden opgebouwd. 
+_Hier is te zien hoe de basis is neergezet, iedereen kon hierbij mooi in zijn eigen section werken. Deze structuur staat ook gelijk met hoe wij het in Figma hadden opgebouwd._ 
 
 ## Code
 
@@ -119,7 +118,7 @@ Om de svg's responsive te krijgen heb ik een hulplijn insgeschakeld. Cyd heeft m
     overflow: visible;
 }
 ```
-Hier staat de CSS van de SVG waardoor de breedte meegaat. 
+_Hier staat de CSS van de SVG waardoor de breedte meegaat. _
 
 ## Greensock  :green_heart:
 
@@ -139,7 +138,7 @@ gsap.to(".nr358", {
   },
 });
 ```
-De innertext optie binnen GSAP zorgt ervoor dat de getallen oplopen van 0 naar het juiste getal.
+_De innertext optie binnen GSAP zorgt ervoor dat de getallen oplopen van 0 naar het juiste getal._
 
 ``` javascript
 gsap.from(".filled", {
@@ -154,16 +153,35 @@ gsap.from(".filled", {
   "--variable": 1,
 });
 ```
-In deze code pas ik door middel van een animatie een clip path aan binnen een path van de SVG, hierdoor wordt door een berekening de svg gevuld. Ook is dit heel makkelijk te vertalen in de verticale versie van dit onderdeel.
+_In deze code pas ik door middel van een animatie een clip path aan binnen een path van de SVG, hierdoor wordt door een berekening de svg gevuld. Ook is dit heel makkelijk te vertalen in de verticale versie van dit onderdeel._
 
 # Integreren :twisted_rightwards_arrows:
-vertellen over de integratie met prismic!
+De opdrachtgever wilde dit project graag koppelen aan een CMS. In eerste instantie dachten wij dat die niet haalbaar was, toch hebben wij ervoor gekozen dit te proberen om hiermee te kunnen oefenen. Nandita heeft een Prismic opgezet waar de data ingezet kan worden die de opdrachtgever dan later daar zelf aan kan passen. Zij heeft ons meegenomen in het proces van de Prismic opzetten en dat te koppelen in onze website. 
+
+[Foto nandita uitleg]
+
+Door gebruik te maken van deze code kunnen wij uit de Prismic de content halen die daar in wordt gezet. 
+
+```Javascript
+const repositoryName = 'projectink'
+const accessToken = 'MC5aSTNldEJVQUFDb0FCNFFt.dSHvv71CND8t77-977-977-9Mzp377-9fjTvv73vv73vv73vv73vv73vv73vv71G77-977-9GO-_ve-_vWrvv718'
+//roep de client(tussenlaag) aan en geef de repo naam en accestoken mee om in de api te kunnen werken
+const client = prismic.createClient(repositoryName, { accessToken })
+//als de connectie gemaakt kan worden haal dan alle data die als type speler heeft op
+// voor elk databundel render het in de html als een speler card
+const init = async () => {
+    const players = await client.getAllByType('spelers')
+``` 
+
 
 # Testen :sparkles:
 Omdat wij met z'n vieren samen werkten heb ik bij iedere keer dat er code werd gepusht de website getest. Er zijn veel conflicten geweest die onderdelen op de website stuk lieten gaan. Door iedere keer de hele website grondig te testen als er code werd toegevoegd heb ik veel stukken code kunnen fixen. 
 
 Ook heb ik de code door de HTML validator gedaan. Hieruit kwamen redelijk wat problemen. 
+<img width="1313" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/dd45a48a-db97-4ff7-8f47-3ffd34417bb7">
+_Resultaten van de HTML validator_
 
+Aan de hand van deze score heb ik de code aangepast zodat bijna alle errors verholpen waren. 
 
 # Oplevering bij de opdrachtgever :office:
 
